@@ -1,0 +1,6 @@
+{
+  "name": "The Life of Joe Biden — Expanded Edition",
+  "description": "Expanded 51,900+ word biography manuscript, cover art, 4-part Kokoro TTS audiobook scripts, YouTube metadata, and automated video workflow by Walusimbi Leon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
